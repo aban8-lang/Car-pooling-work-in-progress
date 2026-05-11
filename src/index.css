@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  
+  --color-brand-50: #f6f6f6;
+  --color-brand-100: #eeeeee;
+  --color-brand-500: #000000;
+  --color-brand-600: #222222;
+  --color-brand-900: #000000;
+  --color-brand-950: #000000;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-zinc-900 font-sans antialiased;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .carpool-button-black {
+    @apply bg-black text-white px-6 py-4 rounded-lg font-bold text-sm transition-all hover:bg-zinc-800 active:scale-[0.98] disabled:bg-zinc-400;
+  }
+
+  .carpool-button-white {
+    @apply bg-white text-black border border-zinc-200 px-6 py-4 rounded-lg font-bold text-sm transition-all hover:bg-zinc-50 active:scale-[0.98];
+  }
+
+  .carpool-input {
+    @apply bg-zinc-100 border-none px-4 py-3 rounded-lg text-sm transition-all outline-none;
+  }
+
+  .stat-box {
+    @apply border border-zinc-100 bg-white p-5 shadow-sm rounded-xl;
+  }
+
+  .glass-card {
+    @apply bg-white border border-zinc-100 shadow-sm rounded-2xl transition-all duration-300;
+  }
+  
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-xl border-b border-zinc-100;
+  }
+  
+  .line {
+    @apply h-[1px] bg-zinc-100 w-full;
+  }
+
+  /* Map styling - Uber like light map */
+  .leaflet-container {
+    @apply w-full h-full grayscale-[0.2] contrast-[1.05];
+    border-radius: inherit;
+  }
+}

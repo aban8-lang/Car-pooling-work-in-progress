@@ -1,0 +1,8 @@
+{
+  "name": "Carpooling",
+  "description": "Go anywhere with Carpooling. Request a ride, hop on a moto, or find intercity carpools with ease.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
