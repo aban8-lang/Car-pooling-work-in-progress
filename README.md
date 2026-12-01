@@ -1,20 +1,61 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Carpooling Platform 🚗
 
-# Run and deploy your AI Studio app
+A web-based carpooling platform designed to help people find and coordinate shared rides, making everyday travel more convenient and potentially reducing individual travel costs.
 
-This contains everything you need to run your app locally.
+## Overview
 
-View your app in AI Studio: https://ai.studio/apps/abc54575-3e59-4575-8960-5d3940e3110a
+This project explores the development of a carpooling application where users can connect with others travelling along similar routes.
 
-## Run Locally
+The goal is to provide a simple platform for discovering ride-sharing opportunities and making travel coordination easier.
 
-**Prerequisites:**  Node.js
+## Project Goals
 
+- Connect passengers and drivers travelling on similar routes.
+- Make ride discovery and coordination easier.
+- Provide a user-friendly interface.
+- Explore practical solutions for shared transportation.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Current Features
+
+- Web application interface.
+- Initial application structure and navigation.
+- Early-stage implementation of the carpooling concept.
+
+*The feature list should be updated as additional functionality is completed.*
+
+## Technology Stack
+
+Update this section with the technologies actually used in the project.
+
+- Frontend: [Add framework]
+- Backend: [Add backend technology]
+- Database: [Add database]
+- Development tools: Git and GitHub
+
+## Project Status
+
+🚧 **Work in Progress**
+
+The project is under active development. Some components are implemented, while other features are still being planned and developed.
+
+### Planned Improvements
+
+- User registration and authentication.
+- Driver and passenger profiles.
+- Ride creation and ride searching.
+- Route and location integration.
+- Ride booking and management.
+- Improved interface and responsive design.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```
